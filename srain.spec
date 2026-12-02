@@ -3,7 +3,7 @@ Version:        1.8.1
 Release:        2
 Summary:        Modern IRC client written in GTK+ 3
 License:        GPLv3+, GPLv2+ and BSD
-URL:            https://srain.im/
+URL:            https://github.com/SrainApp/srain
 Source0:        https://github.com/SrainApp/srain/archive/%{version}/%{name}-%{version}.tar.gz
 
 BuildRequires:  intltool
